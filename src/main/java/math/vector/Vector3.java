@@ -21,6 +21,14 @@ public class Vector3 {
         return z;
     }
 
+    public Vector3 add (Vector3 other) {
+        return new Vector3(x + other.x, y + other.y, z + other.z);
+    }
+
+    public Vector3 subtract (Vector3 other) {
+        return new Vector3(x - other.x, y - other.y, z - other.z);
+    }
+
     public boolean equals ()  {
         return true;
     }
