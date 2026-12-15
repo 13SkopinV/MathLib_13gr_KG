@@ -1,4 +1,4 @@
 package math.matrix;
 
-public class matrix4 {
+public class Matrix3 {
 }

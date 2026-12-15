@@ -1,9 +1,9 @@
 package math.vector;
 
-public class vector3 {
+public class Vector3 {
     private final double x, y, z;
 
-    public vector3(double x, double y, double z) {
+    public Vector3(double x, double y, double z) {
         this.x = x;
         this.y = y;
         this.z = z;
@@ -19,5 +19,9 @@ public class vector3 {
 
     public double getZ() {
         return z;
+    }
+
+    public boolean equals ()  {
+        return true;
     }
 }

@@ -1,4 +1,4 @@
 package math.vector;
 
-public class vector2 {
+public class Vector4 {
 }
