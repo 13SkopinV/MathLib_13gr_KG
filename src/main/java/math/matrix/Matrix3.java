@@ -64,4 +64,28 @@ public class Matrix3 {
         double z = data[2][0] * v.getX() + data[2][1] * v.getY() + data[2][2] * v.getZ();
         return new Vector3(x, y, z);
     }
+
+    public Matrix3 multiply(Matrix3 m) {
+        Matrix3 result = new Matrix3();
+        for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 3; j++) {
+                double sum = 0;
+                for (int k = 0; k < 3; k++) {
+                    sum += data[i][k] * m.data[k][j];
+                }
+                result.data[i][j] = sum;
+            }
+        }
+        return result;
+    }
+
+    public Matrix3 transpose() {
+        Matrix3 result = new Matrix3();
+        for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 3; j++) {
+                result.data[i][j] = data[j][i];
+            }
+        }
+        return result;
+    }
 }
