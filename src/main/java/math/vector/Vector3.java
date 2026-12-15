@@ -44,6 +44,21 @@ public class Vector3 {
         return Math.sqrt(x * x + y * y + z * z);
     }
 
+    public Vector3 normalize() {
+        double len = length();
+        if (len == 0) throw new MathException("нулевой вектор нормализовать нельзя");
+        return new Vector3(x / len, y / len, z / len);
+    }
+
+    public double dot(Vector3 v) {
+        return x * v.x + y * v.y + z * v.z;
+    }
+
+    public Vector3 cross(Vector3 v) {
+        return new Vector3(y * v.z - z * v.y, z * v.x - x * v.z, x * v.y - y * v.x);
+    }
+
+
     public boolean equals ()  {
         return true;
     }
