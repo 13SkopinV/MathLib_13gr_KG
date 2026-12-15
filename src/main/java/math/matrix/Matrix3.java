@@ -17,4 +17,23 @@ public class Matrix3 {
             }
         }
     }
+
+    public Matrix3() {
+    }
+
+    public double get(int row, int col) {
+        return data[row][col];
+    }
+
+    public static Matrix3 zero() {
+        return new Matrix3();
+    }
+
+    public static Matrix3 one() {
+        Matrix3 m = new Matrix3();
+        for (int i = 0; i < 3; i++) {
+            m.data[i][i] = 1;
+        }
+        return m;
+    }
 }
