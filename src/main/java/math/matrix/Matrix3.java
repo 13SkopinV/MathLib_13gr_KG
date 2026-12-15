@@ -1,6 +1,7 @@
 package math.matrix;
 
 import math.exception.MathException;
+import math.vector.Vector3;
 
 public class Matrix3 {
     private final double[][] data = new double[3][3];
@@ -55,5 +56,12 @@ public class Matrix3 {
             }
         }
         return result;
+    }
+
+    public Vector3 multiply(Vector3 v) {
+        double x = data[0][0] * v.getX() + data[0][1] * v.getY() + data[0][2] * v.getZ();
+        double y = data[1][0] * v.getX() + data[1][1] * v.getY() + data[1][2] * v.getZ();
+        double z = data[2][0] * v.getX() + data[2][1] * v.getY() + data[2][2] * v.getZ();
+        return new Vector3(x, y, z);
     }
 }
