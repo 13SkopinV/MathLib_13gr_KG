@@ -36,4 +36,24 @@ public class Matrix3 {
         }
         return m;
     }
+
+    public Matrix3 add(Matrix3 m) {
+        Matrix3 result = new Matrix3();
+        for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 3; j++) {
+                result.data[i][j] = data[i][j] + m.data[i][j];
+            }
+        }
+        return result;
+    }
+
+    public Matrix3 subtract(Matrix3 m) {
+        Matrix3 result = new Matrix3();
+        for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 3; j++) {
+                result.data[i][j] = data[i][j] - m.data[i][j];
+            }
+        }
+        return result;
+    }
 }
