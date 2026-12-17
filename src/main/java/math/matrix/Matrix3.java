@@ -88,4 +88,10 @@ public class Matrix3 {
         }
         return result;
     }
+
+    public double determinant() {
+    double plus = data[0][0] * data[1][1] * data[2][2] + data[0][1] * data[1][2] * data[2][0] + data[0][2] * data[1][0] * data[2][1];
+    double minus = data[0][2] * data[1][1] * data[2][0] + data[0][0] * data[1][2] * data[2][1] + data[0][1] * data[1][0] * data[2][2];
+    return plus - minus;
+    }
 }
