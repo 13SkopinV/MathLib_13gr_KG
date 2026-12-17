@@ -57,9 +57,4 @@ public class Vector3 {
     public Vector3 cross(Vector3 v) {
         return new Vector3(y * v.z - z * v.y, z * v.x - x * v.z, x * v.y - y * v.x);
     }
-
-
-    public boolean equals ()  {
-        return true;
-    }
 }
